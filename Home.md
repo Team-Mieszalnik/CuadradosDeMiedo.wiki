@@ -86,6 +86,13 @@ profesjonalnych zastosowaniach. VS Studio zapewnia dobrą współpracę z Unity,
 
 
 ### 4. Wstępny podział pracy
+<table>
+<tr>
+<td>Michał Szopa</td>
+<td>Michał Lampel</td>
+<td>Dominik Bistyga</td>
+<td>Paweł Zawierucha</td>
+</tr>
 Etap
 Michał Szopa
 Michał Lampel
