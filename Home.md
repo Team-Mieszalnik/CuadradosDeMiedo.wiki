@@ -86,7 +86,7 @@ profesjonalnych zastosowaniach. VS Studio zapewnia dobrą współpracę z Unity,
 
 
 ### 4. Wstępny podział pracy
-<table>
+<table style="text-align:center;">
 	<tr>
 		<th>Etap</th>
 		<th>Michał Szopa</th>
